@@ -1,4 +1,4 @@
-# Workout Motions — Free 3D Exercise Dataset
+# Workout Motions
 
 [![Dataset Validation](https://img.shields.io/badge/validation-25--field%20schema%20verified-047857)](./docs/DATA_VALIDATION.md)
 [![Free Sample](https://img.shields.io/badge/free%20sample-6%20exercises%20%7C%206%20collections-0f172a)](./samples/dataset.json)
