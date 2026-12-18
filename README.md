@@ -20,7 +20,7 @@ Explore **6 free MP4 exercise animations**, **6 matching JSON exercise records**
 
 ## Navigation
 
-[Overview](#project-overview) · [Collections](#collection-comparison-overview) · [Metadata](#exercise-metadata-25-verified-fields) · [Taxonomies](#dataset-taxonomies) · [Examples](#json--csv-examples) · [Local Usage](#local-usage) · [Validation](#dataset-validation) · [Licensing](#licensing-draft) · [Contributing](#contributing)
+[Overview](#project-overview) · [Explore Collections](#explore-our-free-exercise-collection) · [Comparison](#collection-comparison-overview) · [Metadata](#exercise-metadata-25-verified-fields) · [Taxonomies](#dataset-taxonomies) · [Examples](#json--csv-examples) · [Local Usage](#local-usage) · [Validation](#dataset-validation) · [Licensing](#licensing-draft) · [Contributing](#contributing)
 
 ---
 
@@ -37,6 +37,93 @@ This free developer starter repository provides everything you need to evaluate,
 - **Interactive Collection Preview:** Static GitHub Pages web showcase ([`preview/`](./preview/)) featuring a 6-card collection comparison view, 6-per-page exercise gallery, synchronized metadata panel, and smart lazy video loading.
 
 > **Free Sample vs. Complete Collection:** This free repository includes **6 exercise records** spanning **6 collections** (`21.47 MiB` of MP4 assets and `170.1 KiB` of thumbnails) so you can inspect the exact schema and media structure locally. Visit **[https://workoutmotions.com](https://workoutmotions.com)** to explore commercial packages covering the complete **1,500+ exercise collection** across 12 collections.
+
+---
+
+# Explore Our Free Exercise Collection
+
+Preview all six **Workout Motions** collections directly inside this README using native GitHub MP4 video players—or launch the [Live Interactive Preview](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/) to inspect full 25-field exercise metadata and step-by-step instructions.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./public/thumbnails/01_gym_dark_mode/workout/barbell_back_squat.jpg" width="64" align="right" alt="barbell_back_squat thumbnail" />
+
+### Dark Mode Gym
+
+**Catalog Title:** Dark Background · **Type:** Gym & Strength  
+**Exercise:** `barbell_back_squat`
+
+https://github.com/user-attachments/assets/591f157b-02ed-47d1-9440-2bb78673723d
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./public/thumbnails/03_gym_male_grey/workout/dumbbell_spider_curl.jpg" width="64" align="right" alt="Dumbbell Spider Curl thumbnail" />
+
+### Male Grey Gym
+
+**Catalog Title:** White Background · **Type:** Gym & Strength  
+**Exercise:** `Dumbbell Spider Curl`
+
+https://github.com/user-attachments/assets/c5105363-9bed-49ca-a819-00ae35344898
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./public/thumbnails/02_gym_male_red_vertical/workout/cable_tricep_pushdown_v_bar_attachment.jpg" width="44" align="right" alt="Cable Tricep Pushdown (V-Bar attachment)) thumbnail" />
+
+### Male Red Vertical Gym
+
+**Catalog Title:** Male Character · **Type:** Gym & Strength  
+**Exercise:** `Cable Tricep Pushdown (V-Bar attachment))`
+
+https://github.com/user-attachments/assets/282dea80-8980-4763-a8f0-7173cfc3f9df
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./public/thumbnails/05_home_female_400/workout/aeroplan_leg_backward_stretch.jpg" width="64" align="right" alt="Aeroplan Leg Backward Stretch thumbnail" />
+
+### Home Female 400
+
+**Catalog Title:** Female Character · **Type:** Home & Bodyweight  
+**Exercise:** `Aeroplan Leg Backward Stretch`
+
+https://github.com/user-attachments/assets/cb6feff1-4d92-4016-8846-9f425edde020
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./public/thumbnails/11_office_workouts/workout/seated_shoulder_rotate.jpg" width="64" align="right" alt="Seated Shoulder Rotate thumbnail" />
+
+### Office Workouts
+
+**Catalog Title:** Office · **Type:** Workplace Mobility  
+**Exercise:** `Seated Shoulder Rotate`
+
+https://github.com/user-attachments/assets/adb96c76-24cb-42e0-9e66-aa05b917f6e3
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./public/thumbnails/12_face_yoga/workout/cheek_firming_press.jpg" width="64" align="right" alt="Cheek Firming Press thumbnail" />
+
+### Face Yoga
+
+**Catalog Title:** Face · **Type:** Facial Fitness  
+**Exercise:** `Cheek Firming Press`
+
+https://github.com/user-attachments/assets/fc7552d4-7ad8-416a-bf56-f280651feaa6
+
+</td>
+</tr>
+</table>
 
 ---
 
