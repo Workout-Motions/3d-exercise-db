@@ -319,11 +319,61 @@ a:focus-visible,
   color: var(--text-primary);
 }
 
+.collection-card__dataset-name {
+  margin: 0.15rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
 .collection-card__desc {
-  margin: 0.75rem 0 0;
-  font-size: 0.92rem;
+  margin: 0.65rem 0 0;
+  font-size: 0.9rem;
   color: var(--text-secondary);
-  flex: 1 1 auto;
+}
+
+.collection-card__media {
+  position: relative;
+  margin-top: 1rem;
+  border-radius: 0.85rem;
+  overflow: hidden;
+  background: #0f172a;
+  border: 1px solid var(--border-subtle);
+  aspect-ratio: 16 / 9;
+}
+
+.collection-card__video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #0f172a;
+}
+
+.comparison-video-status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.75rem;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  background: rgba(15, 23, 42, 0.72);
+  pointer-events: none;
+}
+
+.comparison-video-status.is-error {
+  background: rgba(15, 23, 42, 0.88);
+  color: #fecaca;
+}
+
+.comparison-video-status[hidden] {
+  display: none;
 }
 
 .collection-card__specs {
@@ -345,13 +395,17 @@ a:focus-visible,
 
 .spec-cell dd {
   margin: 0.2rem 0 0;
-  font-size: 0.9rem;
+  font-size: 0.875rem;
   font-weight: 700;
   color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .collection-card__actions {
-  margin-top: 1.25rem;
+  margin-top: auto;
+  padding-top: 1.15rem;
 }
 
 /* Buttons */

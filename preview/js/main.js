@@ -107,6 +107,7 @@ async function init() {
     countEl: activeCountEl,
     descEl: activeDescEl,
     onEnterCollection: (_collectionName, collectionExercises) => {
+      mediaLoader.pauseComparisonVideos();
       currentCollectionExercises = collectionExercises;
       currentPage = 1;
       selectedExerciseId = null;
@@ -171,6 +172,7 @@ async function init() {
     renderCollectionComparison({
       containerEl: collectionGrid,
       exercises: allExercises,
+      mediaLoader,
       onExploreCollection: (collectionName, triggerBtn) => {
         navigator.openCollection(allExercises, collectionName, triggerBtn);
       },

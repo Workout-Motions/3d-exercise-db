@@ -7,11 +7,13 @@
 
 The **free Workout Motions 3D Exercise Dataset** for developers, fitness app builders, and digital wellness platforms—maintained by **[Workout Motions](https://workoutmotions.com)**.
 
+> **LIVE INTERACTIVE PREVIEW:** [Explore the Interactive 3D Exercise Collection Showcase →](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/)
+
 Explore **6 free MP4 exercise animations**, **6 matching JSON exercise records**, **6 matching CSV exercise records**, a formal **25-field JSON Schema**, developer documentation, and an **interactive collection preview**. When you are ready for production scale, visit **[https://workoutmotions.com](https://workoutmotions.com)** to license the complete **1,500+ exercise collection**.
 
+- **LIVE INTERACTIVE PREVIEW (GitHub Pages):** [https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/)
 - **Official Website (1,500+ Full Library):** [https://workoutmotions.com](https://workoutmotions.com)
-- **GitHub Repository:** [github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset](https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset)
-- **Interactive Exercise Collection Preview (GitHub Pages):** [workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/)
+- **GitHub Repository:** [https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset](https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset)
 - **Support & Licensing Contact:** [support@workoutmotions.com](mailto:support@workoutmotions.com)
 
 ---
@@ -42,14 +44,14 @@ This free developer starter repository provides everything you need to evaluate,
 
 The interactive preview compares **six verified Workout Motions collections** derived directly from the dataset's `collection` field:
 
-| Collection (`collection`) | Catalog Comparison Title | Collection Type | Folder (`folderName`) | Sample Count | Formats |
-| --- | --- | --- | --- | --- | --- |
-| `Dark Mode Gym` | Dark Background | Gym & Strength | `01_gym_dark_mode` | 1 | MP4, JSON, CSV |
-| `Male Grey Gym` | White Background | Gym & Strength | `03_gym_male_grey` | 1 | MP4, JSON, CSV |
-| `Male Red Vertical Gym` | Male Character | Gym & Strength | `02_gym_male_red_vertical` | 1 | MP4, JSON, CSV |
-| `Home Female 400` | Female Character | Home & Bodyweight | `05_home_female_400` | 1 | MP4, JSON, CSV |
-| `Office Workouts` | Office | Workplace Mobility | `11_office_workouts` | 1 | MP4, JSON, CSV |
-| `Face Yoga` | Face | Facial Fitness | `12_face_yoga` | 1 | MP4, JSON, CSV |
+| Collection | Catalog Comparison Title | Collection Type | Sample Count | Formats |
+| --- | --- | --- | --- | --- |
+| `Dark Mode Gym` | Dark Background | Gym & Strength | 1 | MP4, JSON, CSV |
+| `Male Grey Gym` | White Background | Gym & Strength | 1 | MP4, JSON, CSV |
+| `Male Red Vertical Gym` | Male Character | Gym & Strength | 1 | MP4, JSON, CSV |
+| `Home Female 400` | Female Character | Home & Bodyweight | 1 | MP4, JSON, CSV |
+| `Office Workouts` | Office | Workplace Mobility | 1 | MP4, JSON, CSV |
+| `Face Yoga` | Face | Facial Fitness | 1 | MP4, JSON, CSV |
 
 See [`docs/COLLECTIONS.md`](./docs/COLLECTIONS.md) for collection relationships and naming details.
 

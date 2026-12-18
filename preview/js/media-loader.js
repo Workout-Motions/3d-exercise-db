@@ -2,16 +2,165 @@ import { getThumbnailUrl, getVideoUrl } from "./dataset-utils.js";
 
 /**
  * Smart media loader:
- * - Loads visible thumbnails immediately with clean error fallbacks.
- * - Preloads the next 6 thumbnails in the background when idle.
- * - Lazily loads video only when selected and approaching the viewport.
- * - Prevents simultaneous playback of multiple videos.
- * - Pauses video when it scrolls out of view and releases media resources on teardown.
+ * - Comparison cards use poster JPEG thumbnails + preload="none", attaching video src
+ *   only when approaching the viewport, playing only while visible, and pausing on exit.
+ * - Gallery loads visible thumbnails immediately and preloads the next 6 in the background.
+ * - Detail panel lazily loads video on selection/visibility and prevents simultaneous playback.
  */
 export function createMediaLoader() {
   const preloadedUrls = new Set();
-  let activeVideoElement = null;
-  let videoObserver = null;
+  const comparisonObservers = [];
+  const comparisonVideos = new Set();
+  let activeDetailVideo = null;
+  let detailVideoObserver = null;
+
+  function pauseOtherVideos(currentVideo) {
+    document.querySelectorAll("video").forEach((video) => {
+      if (video !== currentVideo && !video.paused) {
+        video.pause();
+      }
+    });
+  }
+
+  function isSectionVisible(el) {
+    return Boolean(el && el.isConnected && !el.closest("[hidden]"));
+  }
+
+  function createComparisonVideoMedia(exercise, label) {
+    const wrapper = document.createElement("div");
+    wrapper.className = "collection-card__media";
+
+    if (!exercise || !exercise.videoFile) {
+      const fallback = document.createElement("div");
+      fallback.className = "media-fallback";
+      fallback.textContent = "Video preview unavailable";
+      wrapper.appendChild(fallback);
+      return wrapper;
+    }
+
+    const posterUrl = getThumbnailUrl(exercise.videoFile);
+    const videoSrc = getVideoUrl(exercise.videoFile);
+
+    const video = document.createElement("video");
+    video.className = "collection-card__video";
+    video.controls = true;
+    video.muted = true;
+    video.playsInline = true;
+    video.loop = true;
+    video.preload = "none";
+    video.poster = posterUrl;
+    video.setAttribute("aria-label", `${label || exercise.collection} (${exercise.name}) video preview`);
+
+    const statusBadge = document.createElement("div");
+    statusBadge.className = "comparison-video-status";
+    statusBadge.hidden = true;
+
+    let hasAttachedSource = false;
+    let hasErrored = false;
+    let isCardVisible = false;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const attachSource = () => {
+      if (hasAttachedSource || hasErrored) return;
+      hasAttachedSource = true;
+      video.src = videoSrc;
+    };
+
+    const tryAutoplayIfVisible = () => {
+      if (!isCardVisible || reduceMotion || hasErrored || !isSectionVisible(wrapper)) return;
+      if (video.paused) {
+        video.play().catch(() => {});
+      }
+    };
+
+    video.addEventListener("loadstart", () => {
+      if (!hasAttachedSource || hasErrored) return;
+      statusBadge.innerHTML = `<span class="spinner" aria-hidden="true"></span><span>Loading video…</span>`;
+      statusBadge.hidden = false;
+    });
+
+    video.addEventListener("loadeddata", () => {
+      statusBadge.hidden = true;
+    });
+
+    video.addEventListener("canplay", () => {
+      statusBadge.hidden = true;
+      tryAutoplayIfVisible();
+    });
+
+    video.addEventListener("playing", () => {
+      statusBadge.hidden = true;
+    });
+
+    video.addEventListener("play", () => {
+      pauseOtherVideos(video);
+    });
+
+    video.addEventListener("error", () => {
+      hasErrored = true;
+      statusBadge.classList.add("is-error");
+      statusBadge.innerHTML = `<span>Video preview unavailable</span>`;
+      statusBadge.hidden = false;
+    });
+
+    wrapper.append(video, statusBadge);
+    comparisonVideos.add(video);
+
+    if ("IntersectionObserver" in window) {
+      const approachObserver = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting && isSectionVisible(wrapper)) {
+            attachSource();
+            approachObserver.disconnect();
+          }
+        },
+        { rootMargin: "80px 0px", threshold: 0 }
+      );
+      approachObserver.observe(wrapper);
+      comparisonObservers.push(approachObserver);
+
+      const visibilityObserver = new IntersectionObserver(
+        ([entry]) => {
+          if (!isSectionVisible(wrapper)) {
+            isCardVisible = false;
+            if (!video.paused) video.pause();
+            return;
+          }
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.35) {
+            isCardVisible = true;
+            attachSource();
+            tryAutoplayIfVisible();
+          } else {
+            isCardVisible = false;
+            if (!video.paused) video.pause();
+          }
+        },
+        { threshold: [0, 0.35] }
+      );
+      visibilityObserver.observe(wrapper);
+      comparisonObservers.push(visibilityObserver);
+    }
+
+    return wrapper;
+  }
+
+  function pauseComparisonVideos() {
+    comparisonVideos.forEach((video) => {
+      if (!video.paused) video.pause();
+    });
+  }
+
+  function releaseComparisonMedia() {
+    while (comparisonObservers.length) {
+      comparisonObservers.pop().disconnect();
+    }
+    comparisonVideos.forEach((video) => {
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+    });
+    comparisonVideos.clear();
+  }
 
   function preloadNextThumbnails(exercises) {
     if (!Array.isArray(exercises) || exercises.length === 0) return;
@@ -76,24 +225,16 @@ export function createMediaLoader() {
   }
 
   function releaseActiveVideo() {
-    if (videoObserver) {
-      videoObserver.disconnect();
-      videoObserver = null;
+    if (detailVideoObserver) {
+      detailVideoObserver.disconnect();
+      detailVideoObserver = null;
     }
-    if (activeVideoElement) {
-      activeVideoElement.pause();
-      activeVideoElement.removeAttribute("src");
-      activeVideoElement.load();
-      activeVideoElement = null;
+    if (activeDetailVideo) {
+      activeDetailVideo.pause();
+      activeDetailVideo.removeAttribute("src");
+      activeDetailVideo.load();
+      activeDetailVideo = null;
     }
-  }
-
-  function pauseOtherVideos(currentVideo) {
-    document.querySelectorAll("video").forEach((video) => {
-      if (video !== currentVideo && !video.paused) {
-        video.pause();
-      }
-    });
   }
 
   function attachDetailVideo({ containerEl, exercise }) {
@@ -108,7 +249,7 @@ export function createMediaLoader() {
     video.playsInline = true;
     video.loop = true;
     video.muted = true;
-    video.preload = "metadata";
+    video.preload = "none";
     video.poster = getThumbnailUrl(exercise.videoFile);
     video.setAttribute("aria-label", `${exercise.name} 3D exercise video preview`);
     if (exercise.aspectRatio) {
@@ -155,10 +296,10 @@ export function createMediaLoader() {
 
     videoBox.append(video, statusEl);
     containerEl.appendChild(videoBox);
-    activeVideoElement = video;
+    activeDetailVideo = video;
 
     if ("IntersectionObserver" in window) {
-      videoObserver = new IntersectionObserver(
+      detailVideoObserver = new IntersectionObserver(
         ([entry]) => {
           if (entry.isIntersecting) {
             mountVideoSource();
@@ -166,15 +307,18 @@ export function createMediaLoader() {
             video.pause();
           }
         },
-        { rootMargin: "160px 0px", threshold: 0.1 }
+        { rootMargin: "120px 0px", threshold: 0.1 }
       );
-      videoObserver.observe(videoBox);
+      detailVideoObserver.observe(videoBox);
     } else {
       mountVideoSource();
     }
   }
 
   return {
+    createComparisonVideoMedia,
+    pauseComparisonVideos,
+    releaseComparisonMedia,
     preloadNextThumbnails,
     createThumbnailMedia,
     attachDetailVideo,
