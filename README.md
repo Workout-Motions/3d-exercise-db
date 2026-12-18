@@ -117,7 +117,7 @@ https://github.com/user-attachments/assets/282dea80-8980-4763-a8f0-7173cfc3f9df
 <sub>Original filename: <code>Aeroplan Leg Backward Stretch</code></sub><br />
 <kbd>MP4 Available</kbd>
 
-https://github.com/user-attachments/assets/cb6feff1-4d92-4016-8846-9f425edde020
+https://github.com/user-attachments/assets/733bd82c-90fa-4404-8c10-c13ca76222e2
 
 </td>
 </tr>
