@@ -3,7 +3,7 @@
 [![Dataset Validation](https://img.shields.io/badge/validation-25--field%20schema%20verified-047857)](./docs/DATA_VALIDATION.md)
 [![Free Sample](https://img.shields.io/badge/free%20sample-6%20exercises%20%7C%206%20collections-0f172a)](./samples/dataset.json)
 [![Formats](https://img.shields.io/badge/formats-JSON%20%2B%20CSV%20%2B%20MP4-059669)](./docs/DATASET_OVERVIEW.md)
-[![License Status](https://img.shields.io/badge/license-draft%20pending%20approval-b45309)](./LICENSE.md)
+[![Sample Terms](https://img.shields.io/badge/sample%20assets-evaluation%20%26%20testing%20only-b45309)](./LICENSE.md)
 
 **Workout Motions** provides studio-grade **3D exercise animation assets** and **structured exercise metadata** built for developers, fitness apps, and digital wellness platforms.
 
@@ -15,7 +15,7 @@ This repository is the **free 6-exercise sample dataset** (6 MP4 animations acro
 
 ## Navigation
 
-[Overview](#project-overview) · [What Makes It Useful](#what-makes-workout-motions-useful) · [Perfect For](#perfect-for) · [Explore Collections](#explore-our-free-exercise-collection) · [Comparison](#collection-comparison-overview) · [Metadata](#exercise-metadata-25-verified-fields) · [Taxonomies](#dataset-taxonomies) · [Examples](#json--csv-examples) · [Local Usage](#local-usage) · [Validation](#dataset-validation) · [Licensing](#licensing-draft) · [Contributing](#contributing)
+[Overview](#project-overview) · [What Makes It Useful](#what-makes-workout-motions-useful) · [Perfect For](#perfect-for) · [Explore Collections](#explore-our-free-exercise-collection) · [Comparison](#collection-comparison-overview) · [Metadata](#exercise-metadata-25-verified-fields) · [Taxonomies](#dataset-taxonomies) · [Examples](#json--csv-examples) · [Local Usage](#local-usage) · [Validation](#dataset-validation) · [Licensing](#licensing--sample-terms) · [Contributing](#contributing)
 
 ---
 
@@ -54,7 +54,7 @@ This free developer starter repository provides everything you need to evaluate,
 - **Read-Only Validation Tooling:** Zero-dependency Node.js scripts ([`scripts/`](./scripts/)) verifying syntax, field types, uniqueness, asset paths, and JSON/CSV parity.
 - **Interactive Collection Preview:** Static GitHub Pages web showcase ([`preview/`](./preview/)) featuring a 6-card collection comparison view, 6-per-page exercise gallery, synchronized metadata panel, and smart lazy video loading.
 
-> **Free Sample vs. Complete Collection:** This free repository includes **6 exercise records** spanning **6 collections** (`21.47 MiB` of MP4 assets and `170.1 KiB` of thumbnails) so you can inspect the exact schema and media structure locally. Visit **[https://workoutmotions.com](https://workoutmotions.com)** to explore commercial packages covering the complete **1,500+ exercise collection** across 12 collections.
+> **Free Sample vs. Complete Collection:** This free repository includes **6 exercise records** spanning **6 collections** (`21.47 MiB` of MP4 assets and `170.1 KiB` of thumbnails) strictly for **private testing, evaluation, preview, local development, integration testing, and private/internal non-production prototypes** (publicly accessible demos and commercial or production use are prohibited). Visit **[https://workoutmotions.com](https://workoutmotions.com)** to purchase the applicable commercial license covering the complete **1,500+ exercise collection** across 12 collections.
 
 ---
 
@@ -329,13 +329,11 @@ All validation scripts verify data integrity without modifying or rewriting `sam
 
 ---
 
-## Licensing (Draft)
+## Licensing & Sample Terms
 
-> **Draft Notice:** Licensing documents in this repository ([`LICENSE.md`](./LICENSE.md) and [`docs/LICENSING.md`](./docs/LICENSING.md)) are **drafts pending owner approval**.
-
-- **Public documentation, schemas, scripts & showcase code:** Prepared for developer evaluation and repository collaboration (final open-source license to be confirmed by owner).
-- **Free sample data (`samples/`) & preview assets (`public/`):** Approved strictly for schema evaluation and previewing. Standalone resale or redistribution is not permitted.
-- **Commercial packages:** Full exercise video libraries (1,500+ exercises) and master datasets are licensed separately at [https://workoutmotions.com/license](https://workoutmotions.com/license).
+- **Free sample assets (`samples/dataset.json`, `samples/dataset.csv`, `public/assets/`, `public/thumbnails/`):** Provided strictly for **private testing, evaluation, preview, local development, integration testing, and private/internal non-production prototypes and demonstrations**. **Publicly accessible demos containing sample videos or dataset assets are not permitted.** Publishing sample assets in released applications, websites, commercial products, or production environments, or reselling/redistributing them, is prohibited. Commercial use requires purchasing the applicable Workout Motions commercial license. See [`LICENSE.md`](./LICENSE.md) and [`docs/LICENSING.md`](./docs/LICENSING.md).
+- **Developer tools & documentation (`schemas/`, `scripts/`, `preview/`, `docs/`, `README.md`):** Maintained separately from the sample media and dataset; specific licensing terms are pending a separate decision by Workout Motions.
+- **Full commercial collection (1,500+ exercises):** Licensed separately through **[https://workoutmotions.com](https://workoutmotions.com)** and governed exclusively by **[https://workoutmotions.com/license](https://workoutmotions.com/license)**.
 
 ---
 
