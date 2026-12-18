@@ -1,4 +1,4 @@
-# Workout Motions — Free Sample Dataset License & Usage Terms
+# Workout Motions - License & Usage Terms
 
 > **Notice:** This document defines the **evaluation-only usage policy** for the free Workout Motions sample dataset and media assets in this repository. It is not a finalized open-source software license grant for the repository tooling or documentation, and it has not been formally executed as a signed legal agreement. For legal inquiries, contact [support@workoutmotions.com](mailto:support@workoutmotions.com).
 
