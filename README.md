@@ -5,22 +5,40 @@
 [![Formats](https://img.shields.io/badge/formats-JSON%20%2B%20CSV%20%2B%20MP4-059669)](./docs/DATASET_OVERVIEW.md)
 [![License Status](https://img.shields.io/badge/license-draft%20pending%20approval-b45309)](./LICENSE.md)
 
-The **free Workout Motions 3D Exercise Dataset** for developers, fitness app builders, and digital wellness platforms—maintained by **[Workout Motions](https://workoutmotions.com)**.
+**Workout Motions** provides studio-grade **3D exercise animation assets** and **structured exercise metadata** built for developers, fitness apps, and digital wellness platforms.
 
-> **LIVE INTERACTIVE PREVIEW:** [Explore the Interactive 3D Exercise Collection Showcase →](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/)
+This repository is the **free 6-exercise sample dataset** (6 MP4 animations across 6 collections with synchronized JSON, CSV, JSON Schema, validation scripts, and an interactive preview) so you can test the data structure locally before licensing the **complete 1,500+ exercise commercial collection** on [Workout Motions](https://workoutmotions.com).
 
-Explore **6 free MP4 exercise animations**, **6 matching JSON exercise records**, **6 matching CSV exercise records**, a formal **25-field JSON Schema**, developer documentation, and an **interactive collection preview**. When you are ready for production scale, visit **[https://workoutmotions.com](https://workoutmotions.com)** to license the complete **1,500+ exercise collection**.
-
-- **LIVE INTERACTIVE PREVIEW (GitHub Pages):** [https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/)
-- **Official Website (1,500+ Full Library):** [https://workoutmotions.com](https://workoutmotions.com)
-- **GitHub Repository:** [https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset](https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset)
-- **Support & Licensing Contact:** [support@workoutmotions.com](mailto:support@workoutmotions.com)
+[![Explore Live Preview](https://img.shields.io/badge/Explore_Live_Preview-047857?style=for-the-badge)](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/) [![Explore Full Collection](https://img.shields.io/badge/Explore_Full_Collection-059669?style=for-the-badge)](https://workoutmotions.com) [![View Source Code](https://img.shields.io/badge/View_Source_Code-0f172a?style=for-the-badge)](https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset) [![Contact Support](https://img.shields.io/badge/Contact_Support-334155?style=for-the-badge)](mailto:support@workoutmotions.com)
 
 ---
 
 ## Navigation
 
-[Overview](#project-overview) · [Explore Collections](#explore-our-free-exercise-collection) · [Comparison](#collection-comparison-overview) · [Metadata](#exercise-metadata-25-verified-fields) · [Taxonomies](#dataset-taxonomies) · [Examples](#json--csv-examples) · [Local Usage](#local-usage) · [Validation](#dataset-validation) · [Licensing](#licensing-draft) · [Contributing](#contributing)
+[Overview](#project-overview) · [What Makes It Useful](#what-makes-workout-motions-useful) · [Perfect For](#perfect-for) · [Explore Collections](#explore-our-free-exercise-collection) · [Comparison](#collection-comparison-overview) · [Metadata](#exercise-metadata-25-verified-fields) · [Taxonomies](#dataset-taxonomies) · [Examples](#json--csv-examples) · [Local Usage](#local-usage) · [Validation](#dataset-validation) · [Licensing](#licensing-draft) · [Contributing](#contributing)
+
+---
+
+## What Makes Workout Motions Useful?
+
+- 🎬 **6 free 3D exercise animation videos** ([`public/assets/`](./public/assets/)) with matching JPEG thumbnails ([`public/thumbnails/`](./public/thumbnails/)).
+- 📄 **Matching JSON and CSV exercise records** ([`samples/dataset.json`](./samples/dataset.json) and [`samples/dataset.csv`](./samples/dataset.csv)) with 100% parity.
+- 🧩 **Structured 25-field exercise metadata schema** preserving identifiers, collections, descriptions, and instructions.
+- ✅ **JSON Schema for data structure validation** ([`schemas/exercise.schema.json`](./schemas/exercise.schema.json), Draft 2020-12).
+- 🛠️ **Dataset validation scripts** ([`scripts/`](./scripts/)) to audit syntax, field types, asset paths, and JSON/CSV consistency.
+- 🖥️ **Interactive exercise preview** ([`preview/`](./preview/)) for browsing all six collections and inspecting exercise metadata.
+- 💪 **Exercise names, muscle information, equipment, and movement metadata** where available.
+- 📁 **Developer-friendly dataset organization** ready to inspect, validate, and prototype locally without a backend.
+- 🏋️ **Suitable for fitness apps, workout platforms, and exercise-related development projects.**
+
+## Perfect For
+
+- Fitness app developers
+- Workout and exercise platform builders
+- Health and wellness technology companies
+- Personal training applications
+- Fitness research and data projects
+- AI-powered fitness application developers
 
 ---
 
