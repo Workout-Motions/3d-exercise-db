@@ -48,24 +48,36 @@ Preview all six **Workout Motions** collections directly inside this README usin
 <tr>
 <td width="50%" valign="top">
 
-<img src="./public/thumbnails/01_gym_dark_mode/workout/barbell_back_squat.jpg" width="64" align="right" alt="barbell_back_squat thumbnail" />
+<img src="./public/thumbnails/01_gym_dark_mode/workout/barbell_back_squat.jpg" height="64" align="right" alt="Dark Mode Gym — barbell_back_squat thumbnail" />
 
-### Dark Mode Gym
+<sup><strong>Dark Mode Gym</strong></sup>
+<h3>Dark Background</h3>
+<sub>Gym &amp; Strength</sub>
 
-**Catalog Title:** Dark Background · **Type:** Gym & Strength  
-**Exercise:** `barbell_back_squat`
+<hr />
+
+<sub><strong>Exercise</strong></sub><br />
+<strong>barbell_back_squat</strong><br />
+<sub>Original filename: <code>barbell_back_squat</code></sub><br />
+<kbd>MP4 Available</kbd>
 
 https://github.com/user-attachments/assets/591f157b-02ed-47d1-9440-2bb78673723d
 
 </td>
 <td width="50%" valign="top">
 
-<img src="./public/thumbnails/03_gym_male_grey/workout/dumbbell_spider_curl.jpg" width="64" align="right" alt="Dumbbell Spider Curl thumbnail" />
+<img src="./public/thumbnails/03_gym_male_grey/workout/dumbbell_spider_curl.jpg" height="64" align="right" alt="Male Grey Gym — Dumbbell Spider Curl thumbnail" />
 
-### Male Grey Gym
+<sup><strong>Male Grey Gym</strong></sup>
+<h3>White Background</h3>
+<sub>Gym &amp; Strength</sub>
 
-**Catalog Title:** White Background · **Type:** Gym & Strength  
-**Exercise:** `Dumbbell Spider Curl`
+<hr />
+
+<sub><strong>Exercise</strong></sub><br />
+<strong>Dumbbell Spider Curl</strong><br />
+<sub>Original filename: <code>Dumbbell Spider Curl</code></sub><br />
+<kbd>MP4 Available</kbd>
 
 https://github.com/user-attachments/assets/c5105363-9bed-49ca-a819-00ae35344898
 
@@ -74,24 +86,36 @@ https://github.com/user-attachments/assets/c5105363-9bed-49ca-a819-00ae35344898
 <tr>
 <td width="50%" valign="top">
 
-<img src="./public/thumbnails/02_gym_male_red_vertical/workout/cable_tricep_pushdown_v_bar_attachment.jpg" width="44" align="right" alt="Cable Tricep Pushdown (V-Bar attachment)) thumbnail" />
+<img src="./public/thumbnails/02_gym_male_red_vertical/workout/cable_tricep_pushdown_v_bar_attachment.jpg" height="64" align="right" alt="Male Red Vertical Gym — Cable Tricep Pushdown (V-Bar attachment)) thumbnail" />
 
-### Male Red Vertical Gym
+<sup><strong>Male Red Vertical Gym</strong></sup>
+<h3>Male Character</h3>
+<sub>Gym &amp; Strength</sub>
 
-**Catalog Title:** Male Character · **Type:** Gym & Strength  
-**Exercise:** `Cable Tricep Pushdown (V-Bar attachment))`
+<hr />
+
+<sub><strong>Exercise</strong></sub><br />
+<strong>Cable Tricep Pushdown (V-Bar attachment))</strong><br />
+<sub>Original filename: <code>Cable Tricep Pushdown (V-Bar attachment))</code></sub><br />
+<kbd>MP4 Available</kbd>
 
 https://github.com/user-attachments/assets/282dea80-8980-4763-a8f0-7173cfc3f9df
 
 </td>
 <td width="50%" valign="top">
 
-<img src="./public/thumbnails/05_home_female_400/workout/aeroplan_leg_backward_stretch.jpg" width="64" align="right" alt="Aeroplan Leg Backward Stretch thumbnail" />
+<img src="./public/thumbnails/05_home_female_400/workout/aeroplan_leg_backward_stretch.jpg" height="64" align="right" alt="Home Female 400 — Aeroplan Leg Backward Stretch thumbnail" />
 
-### Home Female 400
+<sup><strong>Home Female 400</strong></sup>
+<h3>Female Character</h3>
+<sub>Home &amp; Bodyweight</sub>
 
-**Catalog Title:** Female Character · **Type:** Home & Bodyweight  
-**Exercise:** `Aeroplan Leg Backward Stretch`
+<hr />
+
+<sub><strong>Exercise</strong></sub><br />
+<strong>Aeroplan Leg Backward Stretch</strong><br />
+<sub>Original filename: <code>Aeroplan Leg Backward Stretch</code></sub><br />
+<kbd>MP4 Available</kbd>
 
 https://github.com/user-attachments/assets/cb6feff1-4d92-4016-8846-9f425edde020
 
@@ -100,24 +124,36 @@ https://github.com/user-attachments/assets/cb6feff1-4d92-4016-8846-9f425edde020
 <tr>
 <td width="50%" valign="top">
 
-<img src="./public/thumbnails/11_office_workouts/workout/seated_shoulder_rotate.jpg" width="64" align="right" alt="Seated Shoulder Rotate thumbnail" />
+<img src="./public/thumbnails/11_office_workouts/workout/seated_shoulder_rotate.jpg" height="64" align="right" alt="Office Workouts — Seated Shoulder Rotate thumbnail" />
 
-### Office Workouts
+<sup><strong>Office Workouts</strong></sup>
+<h3>Office</h3>
+<sub>Workplace Mobility</sub>
 
-**Catalog Title:** Office · **Type:** Workplace Mobility  
-**Exercise:** `Seated Shoulder Rotate`
+<hr />
+
+<sub><strong>Exercise</strong></sub><br />
+<strong>Seated Shoulder Rotate</strong><br />
+<sub>Original filename: <code>Seated Shoulder Rotate</code></sub><br />
+<kbd>MP4 Available</kbd>
 
 https://github.com/user-attachments/assets/adb96c76-24cb-42e0-9e66-aa05b917f6e3
 
 </td>
 <td width="50%" valign="top">
 
-<img src="./public/thumbnails/12_face_yoga/workout/cheek_firming_press.jpg" width="64" align="right" alt="Cheek Firming Press thumbnail" />
+<img src="./public/thumbnails/12_face_yoga/workout/cheek_firming_press.jpg" height="64" align="right" alt="Face Yoga — Cheek Firming Press thumbnail" />
 
-### Face Yoga
+<sup><strong>Face Yoga</strong></sup>
+<h3>Face</h3>
+<sub>Facial Fitness</sub>
 
-**Catalog Title:** Face · **Type:** Facial Fitness  
-**Exercise:** `Cheek Firming Press`
+<hr />
+
+<sub><strong>Exercise</strong></sub><br />
+<strong>Cheek Firming Press</strong><br />
+<sub>Original filename: <code>Cheek Firming Press</code></sub><br />
+<kbd>MP4 Available</kbd>
 
 https://github.com/user-attachments/assets/fc7552d4-7ad8-416a-bf56-f280651feaa6
 
