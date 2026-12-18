@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workout Motions | Exercise Collection Showcase</title>
+  <meta name="description" content="Explore Workout Motions 3D exercise collections, inspect synchronized JSON and CSV metadata, and preview approved workout animations.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    Workout Motions Public Dataset · 25-Field JSON &amp; CSV Schema · Approved Sample Collection Showcase
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#collections" class="brand-link" id="brand-home-link">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+        </span>
+        <span class="brand-text">Workout <span>Motions</span></span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary links">
+        <a href="https://workoutmotions.com/" target="_blank" rel="noopener noreferrer">Official Website</a>
+        <a href="https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <a href="https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset/tree/main/docs" target="_blank" rel="noopener noreferrer" id="docs-link">Documentation</a>
+        <a href="mailto:support@workoutmotions.com" class="nav-cta">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero-band">
+      <div class="container hero-inner">
+        <p class="eyebrow">EXPLORE OUR COLLECTIONS</p>
+        <h1 class="hero-title">Find the Right 3D Exercise Collection for Your Platform</h1>
+        <p class="hero-subtitle">
+          Compare Workout Motions animation collections using live local JSON metadata, inspect synchronized exercise records, and preview approved sample MP4 movements.
+        </p>
+        <div class="hero-meta" id="dataset-summary-bar" aria-live="polite">
+          <span class="meta-pill">Loading dataset summary…</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container workspace-shell">
+      <div id="app-error" class="status-banner status-banner--error" role="alert" hidden></div>
+
+      <!-- View 1: Six-Card Collection Comparison -->
+      <section id="collection-comparison-view" aria-labelledby="comparison-heading">
+        <div class="section-header">
+          <div>
+            <h2 id="comparison-heading" class="section-title">Collection Comparison</h2>
+            <p class="section-desc">
+              Select a collection below to browse its exercise previews and inspect exact dataset metadata.
+            </p>
+          </div>
+          <span class="badge badge--emerald">6 Verified Collections</span>
+        </div>
+
+        <div id="collection-grid" class="collection-grid" role="list"></div>
+      </section>
+
+      <!-- View 2: Selected Collection Gallery + Synchronized Detail Panel -->
+      <section id="collection-detail-view" aria-labelledby="active-collection-title" hidden>
+        <div class="collection-topbar">
+          <button type="button" id="back-to-collections-btn" class="btn btn--secondary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5M12 19l-7-7 7-7"></path>
+            </svg>
+            Back to Collections
+          </button>
+
+          <div class="collection-heading-group">
+            <p id="active-collection-type" class="eyebrow"></p>
+            <div class="collection-title-row">
+              <h2 id="active-collection-title" class="section-title"></h2>
+              <span id="active-collection-count" class="badge badge--emerald"></span>
+            </div>
+            <p id="active-collection-desc" class="section-desc"></p>
+          </div>
+        </div>
+
+        <div class="collection-layout">
+          <div class="gallery-column">
+            <div class="gallery-header">
+              <h3 class="panel-heading">Exercise Preview Gallery</h3>
+              <p id="gallery-range-label" class="gallery-range"></p>
+            </div>
+
+            <div class="gallery-viewport">
+              <div id="exercise-gallery-grid" class="exercise-grid" role="list"></div>
+            </div>
+
+            <nav id="gallery-pagination" class="pagination-bar" aria-label="Exercise gallery pagination">
+              <button type="button" id="prev-page-btn" class="btn btn--outline" aria-label="Previous six exercises">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6"></path>
+                </svg>
+                Previous
+              </button>
+              <span id="page-indicator" class="page-indicator" aria-live="polite">Page 1 of 1</span>
+              <button type="button" id="next-page-btn" class="btn btn--outline" aria-label="Next six exercises">
+                Next
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6"></path>
+                </svg>
+              </button>
+            </nav>
+          </div>
+
+          <aside id="exercise-detail-panel" class="detail-panel" aria-labelledby="detail-exercise-name" aria-live="polite">
+            <div id="detail-empty" class="detail-empty">
+              Select an exercise card to inspect its preview and dataset metadata.
+            </div>
+            <div id="detail-content" hidden></div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Workout Motions</strong> · Static Exercise Collection Showcase
+        <p class="footer-note">
+          Powered by local JSON metadata and approved public preview assets. Commercial packages are licensed separately at
+          <a href="https://workoutmotions.com/" target="_blank" rel="noopener noreferrer">workoutmotions.com</a>.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:support@workoutmotions.com">support@workoutmotions.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

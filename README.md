@@ -1,0 +1,206 @@
+# Workout Motions — Free 3D Exercise Dataset
+
+[![Dataset Validation](https://img.shields.io/badge/validation-25--field%20schema%20verified-047857)](./docs/DATA_VALIDATION.md)
+[![Free Sample](https://img.shields.io/badge/free%20sample-6%20exercises%20%7C%206%20collections-0f172a)](./samples/dataset.json)
+[![Formats](https://img.shields.io/badge/formats-JSON%20%2B%20CSV%20%2B%20MP4-059669)](./docs/DATASET_OVERVIEW.md)
+[![License Status](https://img.shields.io/badge/license-draft%20pending%20approval-b45309)](./LICENSE.md)
+
+The **free Workout Motions 3D Exercise Dataset** for developers, fitness app builders, and digital wellness platforms—maintained by **[Workout Motions](https://workoutmotions.com)**.
+
+Explore **6 free MP4 exercise animations**, **6 matching JSON exercise records**, **6 matching CSV exercise records**, a formal **25-field JSON Schema**, developer documentation, and an **interactive collection preview**. When you are ready for production scale, visit **[https://workoutmotions.com](https://workoutmotions.com)** to license the complete **1,500+ exercise collection**.
+
+- **Official Website (1,500+ Full Library):** [https://workoutmotions.com](https://workoutmotions.com)
+- **GitHub Repository:** [github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset](https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset)
+- **Interactive Exercise Collection Preview (GitHub Pages):** [workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/)
+- **Support & Licensing Contact:** [support@workoutmotions.com](mailto:support@workoutmotions.com)
+
+---
+
+## Navigation
+
+[Overview](#project-overview) · [Collections](#collection-comparison-overview) · [Metadata](#exercise-metadata-25-verified-fields) · [Taxonomies](#dataset-taxonomies) · [Examples](#json--csv-examples) · [Local Usage](#local-usage) · [Validation](#dataset-validation) · [Licensing](#licensing-draft) · [Contributing](#contributing)
+
+---
+
+## Project Overview
+
+This free developer starter repository provides everything you need to evaluate, validate, and prototype with the **Workout Motions** structured exercise data model:
+
+- **6 Free MP4 Exercise Animations:** Approved sample 3D workout videos ([`public/assets/`](./public/assets/)) with matching JPEG thumbnails ([`public/thumbnails/`](./public/thumbnails/)).
+- **6 Matching JSON Exercise Records:** Synchronized sample dataset in [`samples/dataset.json`](./samples/dataset.json).
+- **6 Matching CSV Exercise Records:** Tabular counterpart in [`samples/dataset.csv`](./samples/dataset.csv) with 100% field parity.
+- **25-Field JSON Schema:** Formal JSON Schema Draft 2020-12 definition in [`schemas/exercise.schema.json`](./schemas/exercise.schema.json).
+- **Exercise Metadata & Developer Documentation:** Complete field references, taxonomies, and validation guides in [`docs/`](./docs/).
+- **Read-Only Validation Tooling:** Zero-dependency Node.js scripts ([`scripts/`](./scripts/)) verifying syntax, field types, uniqueness, asset paths, and JSON/CSV parity.
+- **Interactive Collection Preview:** Static GitHub Pages web showcase ([`preview/`](./preview/)) featuring a 6-card collection comparison view, 6-per-page exercise gallery, synchronized metadata panel, and smart lazy video loading.
+
+> **Free Sample vs. Complete Collection:** This free repository includes **6 exercise records** spanning **6 collections** (`21.47 MiB` of MP4 assets and `170.1 KiB` of thumbnails) so you can inspect the exact schema and media structure locally. Visit **[https://workoutmotions.com](https://workoutmotions.com)** to explore commercial packages covering the complete **1,500+ exercise collection** across 12 collections.
+
+---
+
+## Collection Comparison Overview
+
+The interactive preview compares **six verified Workout Motions collections** derived directly from the dataset's `collection` field:
+
+| Collection (`collection`) | Catalog Comparison Title | Collection Type | Folder (`folderName`) | Sample Count | Formats |
+| --- | --- | --- | --- | --- | --- |
+| `Dark Mode Gym` | Dark Background | Gym & Strength | `01_gym_dark_mode` | 1 | MP4, JSON, CSV |
+| `Male Grey Gym` | White Background | Gym & Strength | `03_gym_male_grey` | 1 | MP4, JSON, CSV |
+| `Male Red Vertical Gym` | Male Character | Gym & Strength | `02_gym_male_red_vertical` | 1 | MP4, JSON, CSV |
+| `Home Female 400` | Female Character | Home & Bodyweight | `05_home_female_400` | 1 | MP4, JSON, CSV |
+| `Office Workouts` | Office | Workplace Mobility | `11_office_workouts` | 1 | MP4, JSON, CSV |
+| `Face Yoga` | Face | Facial Fitness | `12_face_yoga` | 1 | MP4, JSON, CSV |
+
+See [`docs/COLLECTIONS.md`](./docs/COLLECTIONS.md) for collection relationships and naming details.
+
+---
+
+## Dataset Features
+
+- **25-Field Canonical Schema:** Consistent field order across both JSON objects and CSV columns.
+- **Preserved Identifiers & Folder Mapping:** Every record maps directly from `videoFile` to its MP4 file without modifying original names or IDs.
+- **Nullable-Safe Fields:** Explicitly documents nullable fields (`background`, `aspectRatio`) as `string | null` in JSON and empty strings in CSV.
+- **Rich Coaching Content:** Includes multi-paragraph `description[]`, ordered `instructions[]`, `aliases[]`, and `tags[]`.
+- **Zero-Dependency Validation:** Audit any conforming JSON/CSV dataset with built-in Node.js modules only.
+
+---
+
+## Exercise Metadata (25 Verified Fields)
+
+| Category | Fields |
+| --- | --- |
+| **Identification** | `exerciseId`, `name`, `originalFileName`, `aliases[]`, `isActive` |
+| **Collection & Media** | `pillar`, `collection`, `folderName`, `videoFile`, `background`, `aspectRatio`, `hasMuscleHighlight` |
+| **Anatomy** | `bodyPart`, `primaryMuscles[]`, `secondaryMuscles[]` |
+| **Training Classification** | `equipment[]`, `difficulty`, `category`, `movementPattern`, `forceType`, `mechanics`, `isUnilateral` |
+| **Discovery & Coaching** | `tags[]`, `description[]`, `instructions[]` |
+
+Full field definitions and types are documented in [`docs/JSON_SCHEMA.md`](./docs/JSON_SCHEMA.md) and [`docs/CSV_SCHEMA.md`](./docs/CSV_SCHEMA.md).
+
+---
+
+## Dataset Taxonomies
+
+Verified values observed in the 6 free sample records (`samples/dataset.json`):
+
+- **Exercise Categories (`category`):** `strength` (4), `flexibility` (1), `mobility` (1) — see [`docs/EXERCISE_CATEGORIES.md`](./docs/EXERCISE_CATEGORIES.md)
+- **Body Parts (`bodyPart`):** `legs` (2), `arms` (2), `shoulders` (1), `face` (1) — see [`docs/MUSCLE_GROUPS.md`](./docs/MUSCLE_GROUPS.md)
+- **Primary Muscle Groups (`primaryMuscles[]`):** `gluteus maximus` (2), `hamstrings` (1), `quadriceps` (1), `triceps brachii` (1), `biceps brachii` (1), `rotator cuff` (1), `deltoids` (1), `buccinator` (1), `zygomaticus major` (1) — see [`docs/MUSCLE_GROUPS.md`](./docs/MUSCLE_GROUPS.md)
+- **Equipment (`equipment[]`):** `bodyweight` (2), `barbell` (1), `weight plates` (1), `squat rack` (1), `cable machine` (1), `V-bar attachment` (1), `dumbbells` (1), `incline bench` (1), `chair` (1) — see [`docs/EQUIPMENT.md`](./docs/EQUIPMENT.md)
+- **Difficulty Levels (`difficulty`):** `beginner` (5), `intermediate` (1) — see [`docs/EXERCISE_CATEGORIES.md`](./docs/EXERCISE_CATEGORIES.md)
+- **Movement Patterns (`movementPattern`):** `isolation` (3), `hinge` (1), `squat` (1), `rotation` (1) — see [`docs/MOVEMENT_PATTERNS.md`](./docs/MOVEMENT_PATTERNS.md)
+
+---
+
+## JSON & CSV Examples
+
+### JSON Example (`samples/dataset.json`)
+
+```json
+{
+  "exerciseId": "LCL-03-052",
+  "name": "Dumbbell Spider Curl",
+  "originalFileName": "Dumbbell Spider Curl",
+  "aliases": ["Prone Incline Dumbbell Curl", "Chest-Supported Dumbbell Curl"],
+  "pillar": "1. Gym & Strength",
+  "collection": "Male Grey Gym",
+  "folderName": "03_gym_male_grey",
+  "videoFile": "03_gym_male_grey/workout/dumbbell_spider_curl.mp4",
+  "background": "white",
+  "aspectRatio": "1:1",
+  "bodyPart": "arms",
+  "primaryMuscles": ["biceps brachii"],
+  "secondaryMuscles": ["brachialis", "brachioradialis", "forearm flexors"],
+  "hasMuscleHighlight": false,
+  "equipment": ["dumbbells", "incline bench"],
+  "difficulty": "beginner",
+  "category": "strength",
+  "movementPattern": "isolation",
+  "forceType": "pull",
+  "mechanics": "isolation",
+  "isUnilateral": false,
+  "tags": ["upper body", "biceps peak", "strict isolation", "arm hypertrophy", "dumbbell training"],
+  "isActive": true,
+  "description": [
+    "A chest-supported dumbbell curl performed face-down on an incline bench to completely eliminate body momentum and maximize peak contraction of the biceps. Primarily targets the biceps brachii, assisted by the brachialis and forearm flexors."
+  ],
+  "instructions": [
+    "Lie face-down on a 45-degree incline bench with your upper chest near the top edge and feet planted firmly.",
+    "Hold dumbbells with palms facing forward and let your arms hang straight down perpendicular to the floor.",
+    "Keep your upper arms stationary and curl both dumbbells upward toward your shoulders.",
+    "Pause briefly at the top to squeeze your biceps hard.",
+    "Lower the dumbbells slowly back to full extension without swinging."
+  ]
+}
+```
+
+### CSV Example (`samples/dataset.csv`)
+
+```csv
+exerciseId,name,originalFileName,aliases,pillar,collection,folderName,videoFile,background,aspectRatio,bodyPart,primaryMuscles,secondaryMuscles,hasMuscleHighlight,equipment,difficulty,category,movementPattern,forceType,mechanics,isUnilateral,tags,isActive,description,instructions
+LCL-03-052,Dumbbell Spider Curl,Dumbbell Spider Curl,"[""Prone Incline Dumbbell Curl"", ""Chest-Supported Dumbbell Curl""]",1. Gym & Strength,Male Grey Gym,03_gym_male_grey,03_gym_male_grey/workout/dumbbell_spider_curl.mp4,white,1:1,arms,"[""biceps brachii""]","[""brachialis"", ""brachioradialis"", ""forearm flexors""]",False,"[""dumbbells"", ""incline bench""]",beginner,strength,isolation,pull,isolation,False,"[""upper body"", ""biceps peak"", ""strict isolation"", ""arm hypertrophy"", ""dumbbell training""]",True,"[""A chest-supported dumbbell curl performed face-down on an incline bench to completely eliminate body momentum and maximize peak contraction of the biceps. Primarily targets the biceps brachii, assisted by the brachialis and forearm flexors.""]","[""Lie face-down on a 45-degree incline bench with your upper chest near the top edge and feet planted firmly."", ""Hold dumbbells with palms facing forward and let your arms hang straight down perpendicular to the floor."", ""Keep your upper arms stationary and curl both dumbbells upward toward your shoulders."", ""Pause briefly at the top to squeeze your biceps hard."", ""Lower the dumbbells slowly back to full extension without swinging.""]"
+```
+
+---
+
+## Local Usage
+
+Clone or download the repository, then start any static HTTP server from the repository root to launch the interactive preview:
+
+```bash
+npx serve .
+```
+
+Open `http://localhost:3000/preview/` in your browser. For full setup and GitHub Pages deployment steps, read [`docs/GETTING_STARTED.md`](./docs/GETTING_STARTED.md).
+
+---
+
+## Dataset Validation
+
+Run the read-only validation scripts using Node.js (v18+):
+
+```bash
+node scripts/validate-json.js
+node scripts/validate-csv.js
+node scripts/validate-dataset.js
+node scripts/generate-statistics.js
+```
+
+All validation scripts verify data integrity without modifying or rewriting `samples/dataset.json` or `samples/dataset.csv`. See [`docs/DATA_VALIDATION.md`](./docs/DATA_VALIDATION.md) for full details.
+
+---
+
+## Documentation Index
+
+- [`docs/GETTING_STARTED.md`](./docs/GETTING_STARTED.md)
+- [`docs/DATASET_OVERVIEW.md`](./docs/DATASET_OVERVIEW.md)
+- [`docs/JSON_SCHEMA.md`](./docs/JSON_SCHEMA.md)
+- [`docs/CSV_SCHEMA.md`](./docs/CSV_SCHEMA.md)
+- [`docs/COLLECTIONS.md`](./docs/COLLECTIONS.md)
+- [`docs/EXERCISE_CATEGORIES.md`](./docs/EXERCISE_CATEGORIES.md)
+- [`docs/MUSCLE_GROUPS.md`](./docs/MUSCLE_GROUPS.md)
+- [`docs/EQUIPMENT.md`](./docs/EQUIPMENT.md)
+- [`docs/MOVEMENT_PATTERNS.md`](./docs/MOVEMENT_PATTERNS.md)
+- [`docs/DATA_VALIDATION.md`](./docs/DATA_VALIDATION.md)
+- [`docs/LICENSING.md`](./docs/LICENSING.md)
+
+---
+
+## Licensing (Draft)
+
+> **Draft Notice:** Licensing documents in this repository ([`LICENSE.md`](./LICENSE.md) and [`docs/LICENSING.md`](./docs/LICENSING.md)) are **drafts pending owner approval**.
+
+- **Public documentation, schemas, scripts & showcase code:** Prepared for developer evaluation and repository collaboration (final open-source license to be confirmed by owner).
+- **Free sample data (`samples/`) & preview assets (`public/`):** Approved strictly for schema evaluation and previewing. Standalone resale or redistribution is not permitted.
+- **Commercial packages:** Full exercise video libraries (1,500+ exercises) and master datasets are licensed separately at [https://workoutmotions.com/license](https://workoutmotions.com/license).
+
+---
+
+## Contributing
+
+Contributions to documentation, validation scripts, and the static preview showcase are welcome. Please read [`CONTRIBUTING.md`](./CONTRIBUTING.md) and [`SECURITY.md`](./SECURITY.md) before opening a pull request.
+
+## Contact
+
+- **Official Website:** [https://workoutmotions.com](https://workoutmotions.com)
+- **Support & Licensing:** [support@workoutmotions.com](mailto:support@workoutmotions.com)

@@ -1,0 +1,253 @@
+[
+{
+"exerciseId": "LCL-05-008",
+"name": "Aeroplan Leg Backward Stretch",
+"originalFileName": "Aeroplan Leg Backward Stretch",
+"aliases": ["Single-Leg Hinge Hamstring Stretch", "Airplane Hamstring Stretch"],
+"pillar": "3. Home & Bodyweight",
+"collection": "Home Female 400",
+"folderName": "05_home_female_400",
+"videoFile": "05_home_female_400/workout/aeroplan_leg_backward_stretch.mp4",
+"background": "white",
+"aspectRatio": "1:1",
+"bodyPart": "legs",
+"primaryMuscles": ["hamstrings", "gluteus maximus"],
+"secondaryMuscles": ["gluteus medius", "erector spinae", "iliopsoas"],
+"hasMuscleHighlight": false,
+"equipment": ["bodyweight"],
+"difficulty": "beginner",
+"category": "flexibility",
+"movementPattern": "hinge",
+"forceType": "static",
+"mechanics": "compound",
+"isUnilateral": true,
+"tags": ["flexibility", "hamstring stretch", "balance", "unilateral", "home workout"],
+"isActive": true,
+"description": [
+"A standing single-leg backward-extension stretch that simultaneously lengthens the standing-leg hamstring while opening the trailing hip flexor and training balance. Primarily stretches the hamstrings and glutes."
+],
+"instructions": [
+"Stand tall on one slightly softened leg with arms extended to your sides for balance.",
+"Hinge gently forward from your hips as you reach your free leg smoothly backward.",
+"Pause once you feel a comfortable stretch along the back of your standing thigh.",
+"Keep your hips square and spine long while holding steadily for 15 to 20 seconds.",
+"Return smoothly to standing and repeat on the opposite side."
+]
+},
+
+{
+"exerciseId": "LCL-01-004",
+"name": "barbell_back_squat",
+"originalFileName": "barbell_back_squat",
+"aliases": ["Back Squat", "Barbell Squat"],
+"pillar": "1. Gym & Strength",
+"collection": "Dark Mode Gym",
+"folderName": "01_gym_dark_mode",
+"videoFile": "01_gym_dark_mode/workout/barbell_back_squat.mp4",
+"background": "dark-charcoal",
+"aspectRatio": "1:1",
+"bodyPart": "legs",
+"primaryMuscles": ["quadriceps", "gluteus maximus"],
+"secondaryMuscles": ["hamstrings", "adductors", "erector spinae", "rectus abdominis"],
+"hasMuscleHighlight": false,
+"equipment": ["barbell", "weight plates", "squat rack"],
+"difficulty": "intermediate",
+"category": "strength",
+"movementPattern": "squat",
+"forceType": "push",
+"mechanics": "compound",
+"isUnilateral": false,
+"tags": ["lower body", "leg strength", "quad focused", "glute development", "barbell training", "free weights"],
+"isActive": true,
+"description": [
+"A primary lower-body compound lift for developing overall leg strength, muscle mass, and full-body stability. It primarily targets the quadriceps and gluteus maximus while heavily recruiting the hamstrings, adductors, and spinal erectors."
+],
+"instructions": [
+"Position the barbell across your upper back in a squat rack, grip it firmly, and unrack by standing tall.",
+"Take two controlled steps back and set your feet roughly shoulder-width apart with toes slightly turned out.",
+"Inhale deeply into your torso, brace your core, and keep your spine neutral.",
+"Bend at the hips and knees to descend until your thighs are at least parallel to the floor.",
+"Drive through your whole foot to stand back up to the starting position while maintaining a steady torso angle."
+]
+},
+{
+"exerciseId": "LCL-02-038",
+"name": "Cable Tricep Pushdown (V-Bar attachment))",
+"originalFileName": "Cable Tricep Pushdown (V-Bar attachment))",
+"aliases": ["V-Bar Triceps Pushdown", "Cable V-Bar Pressdown"],
+"pillar": "1. Gym & Strength",
+"collection": "Male Red Vertical Gym",
+"folderName": "02_gym_male_red_vertical",
+"videoFile": "02_gym_male_red_vertical/workout/cable_tricep_pushdown_v_bar_attachment.mp4",
+"background": null,
+"aspectRatio": null,
+"bodyPart": "arms",
+"primaryMuscles": ["triceps brachii"],
+"secondaryMuscles": ["anconeus", "forearm flexors"],
+"hasMuscleHighlight": false,
+"equipment": ["cable machine", "V-bar attachment"],
+"difficulty": "beginner",
+"category": "strength",
+"movementPattern": "isolation",
+"forceType": "push",
+"mechanics": "isolation",
+"isUnilateral": false,
+"tags": ["upper body", "triceps isolation", "arm hypertrophy", "wrist friendly", "cable training"],
+"isActive": true,
+"description": [
+"A high-pulley triceps pushdown using an angled V-bar to align the wrists comfortably while allowing heavy isolation of elbow extension. Primarily targets the triceps brachii, with minor stabilization from the anconeus and forearms."
+],
+"instructions": [
+"Attach a V-bar to a high cable pulley and grip it with an overhand grip and elbows tucked snugly at your sides.",
+"Stand tall with a slight forward lean from the hips and brace your core.",
+"Press the V-bar straight downward by extending your elbows until your arms are fully straight.",
+"Squeeze your triceps firmly at the bottom without letting your shoulders roll forward.",
+"Allow the bar to rise slowly back to roughly 90 degrees of elbow flexion while keeping your upper arms pinned."
+]
+},
+{
+"exerciseId": "LCL-03-052",
+"name": "Dumbbell Spider Curl",
+"originalFileName": "Dumbbell Spider Curl",
+"aliases": ["Prone Incline Dumbbell Curl", "Chest-Supported Dumbbell Curl"],
+"pillar": "1. Gym & Strength",
+"collection": "Male Grey Gym",
+"folderName": "03_gym_male_grey",
+"videoFile": "03_gym_male_grey/workout/dumbbell_spider_curl.mp4",
+"background": "white",
+"aspectRatio": "1:1",
+"bodyPart": "arms",
+"primaryMuscles": ["biceps brachii"],
+"secondaryMuscles": ["brachialis", "brachioradialis", "forearm flexors"],
+"hasMuscleHighlight": false,
+"equipment": ["dumbbells", "incline bench"],
+"difficulty": "beginner",
+"category": "strength",
+"movementPattern": "isolation",
+"forceType": "pull",
+"mechanics": "isolation",
+"isUnilateral": false,
+"tags": ["upper body", "biceps peak", "strict isolation", "arm hypertrophy", "dumbbell training"],
+"isActive": true,
+"description": [
+"A chest-supported dumbbell curl performed face-down on an incline bench to completely eliminate body momentum and maximize peak contraction of the biceps. Primarily targets the biceps brachii, assisted by the brachialis and forearm flexors."
+],
+"instructions": [
+"Lie face-down on a 45-degree incline bench with your upper chest near the top edge and feet planted firmly.",
+"Hold dumbbells with palms facing forward and let your arms hang straight down perpendicular to the floor.",
+"Keep your upper arms stationary and curl both dumbbells upward toward your shoulders.",
+"Pause briefly at the top to squeeze your biceps hard.",
+"Lower the dumbbells slowly back to full extension without swinging."
+]
+},
+
+{
+"exerciseId": "LCL-11-045",
+"name": "Seated Shoulder Rotate",
+"originalFileName": "Seated Shoulder Rotate",
+"aliases": [
+"Seated Shoulder External and Internal Rotation",
+"Chair Shoulder Rotations"
+],
+"pillar": "11. Office Workouts",
+"collection": "Office Workouts",
+"folderName": "11_office_workouts",
+"videoFile": "11_office_workouts/workout/seated_shoulder_rotate.mp4",
+"background": "white",
+"aspectRatio": "1:1",
+"bodyPart": "shoulders",
+"primaryMuscles": [
+"rotator cuff",
+"deltoids"
+],
+"secondaryMuscles": [
+"rhomboids",
+"pectoralis major",
+"trapezius"
+],
+"hasMuscleHighlight": false,
+"equipment": [
+"chair"
+],
+"difficulty": "beginner",
+"category": "mobility",
+"movementPattern": "rotation",
+"forceType": "static",
+"mechanics": "isolation",
+"isUnilateral": false,
+"tags": [
+"shoulder mobility",
+"rotator cuff",
+"posture relief",
+"seated exercise",
+"office workout"
+],
+"isActive": true,
+"description": [
+"A seated rotational shoulder drill designed to maintain healthy joint mechanics and relieve stiffness from forward-rolled desk posture. It primarily targets the rotator cuff and deltoids with support from the rhomboids and trapezius."
+],
+"instructions": [
+"Sit upright in your chair with both feet flat on the floor and your spine lengthened.",
+"Position your arms either bent at 90 degrees by your sides or raised to shoulder height with elbows bent.",
+"Rotate your upper arms smoothly outward so your forearms turn away or upward, opening the front of the shoulders.",
+"Pause briefly at the end of your comfortable range without arching your lower back.",
+"Rotate smoothly back inward to the starting position with control.",
+"Continue alternating in a steady, pain-free rhythm."
+]
+},
+{
+    "exerciseId": "LCL-12-005",
+    "name": "Cheek Firming Press",
+    "originalFileName": "Cheek Firming Press",
+    "aliases": [
+      "Isometric Cheek Press",
+      "Cheek Resistance Press"
+    ],
+    "pillar": "12. Face Yoga",
+    "collection": "Face Yoga",
+    "folderName": "12_face_yoga",
+    "videoFile": "12_face_yoga/workout/cheek_firming_press.mp4",
+    "background": "white",
+    "aspectRatio": "1:1",
+    "bodyPart": "face",
+    "primaryMuscles": [
+      "buccinator",
+      "zygomaticus major"
+    ],
+    "secondaryMuscles": [
+      "orbicularis oris",
+      "risorius"
+    ],
+    "hasMuscleHighlight": false,
+    "equipment": [
+      "bodyweight"
+    ],
+    "difficulty": "beginner",
+    "category": "strength",
+    "movementPattern": "isolation",
+    "forceType": "static",
+    "mechanics": "isolation",
+    "isUnilateral": false,
+    "tags": [
+      "face yoga",
+      "cheek firming",
+      "isometric",
+      "manual resistance",
+      "bodyweight",
+      "no equipment"
+    ],
+    "isActive": true,
+    "description": [
+      "The Cheek Firming Press combines puffed cheeks with light palm pressure to create isometric resistance across the buccinator and zygomaticus major muscles. It builds midface muscular engagement while keeping the neck and shoulders relaxed."
+    ],
+    "instructions": [
+      "Sit tall with your head level and shoulders dropped.",
+      "Inhale and fill your cheeks evenly with air, keeping your lips tightly sealed.",
+      "Place the flat pads of your fingers or palms gently over both cheeks.",
+      "Press inward lightly with your hands while resisting the pressure with your puffed cheeks.",
+      "Hold the isometric tension for 5 to 10 seconds without letting air escape.",
+      "Release your hands, exhale slowly, and relax your facial muscles."
+    ]
+  }
+
+]

@@ -1,0 +1,18 @@
+{
+  "name": "workout-motions-free-exercise-dataset",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free Workout Motions 3D exercise dataset featuring 6 MP4 animations, synchronized JSON and CSV records, JSON Schema, validation scripts, and interactive showcase.",
+  "scripts": {
+    "validate:json": "node scripts/validate-json.js",
+    "validate:csv": "node scripts/validate-csv.js",
+    "validate": "node scripts/validate-dataset.js",
+    "stats": "node scripts/generate-statistics.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/workoutmotionsofficial/workout-motions-free-exercise-dataset.git"
+  },
+  "author": "Workout Motions <support@workoutmotions.com>",
+  "homepage": "https://workoutmotions.com"
+}
