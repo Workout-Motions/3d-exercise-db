@@ -62,124 +62,39 @@ This free developer starter repository provides everything you need to evaluate,
 
 # Explore Our Free Exercise Collection
 
-Preview all six **Workout Motions** collections directly inside this README using native GitHub MP4 video players—or launch the [Live Interactive Preview](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/) to inspect full 25-field exercise metadata and step-by-step instructions.
+Preview **Workout Motions** directly inside this README using a native GitHub MP4 video player—or launch the [Live Interactive Preview](https://workoutmotionsofficial.github.io/workout-motions-free-exercise-dataset/preview/) to inspect all six sample collections, full 25-field exercise metadata, and step-by-step instructions.
 
+<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="640" align="center" valign="top">
 
-<img src="./public/thumbnails/01_gym_dark_mode/workout/barbell_back_squat.jpg" height="64" align="right" alt="Dark Mode Gym — barbell_back_squat thumbnail" />
+<br />
 
-<sup><strong>Dark Mode Gym</strong></sup>
-<h3>Dark Background</h3>
-<sub>Gym &amp; Strength</sub>
+<sup><strong>DARK MODE GYM</strong> · Dark Background · Gym &amp; Strength</sup>
 
-<hr />
-
-<sub><strong>Exercise</strong></sub><br />
-<strong>barbell_back_squat</strong><br />
-<sub>Original filename: <code>barbell_back_squat</code></sub><br />
-<kbd>MP4 Available</kbd>
+<h2>Barbell Back Squat</h2>
 
 https://github.com/user-attachments/assets/591f157b-02ed-47d1-9440-2bb78673723d
 
-</td>
-<td width="50%" valign="top">
-
-<img src="./public/thumbnails/03_gym_male_grey/workout/dumbbell_spider_curl.jpg" height="64" align="right" alt="Male Grey Gym — Dumbbell Spider Curl thumbnail" />
-
-<sup><strong>Male Grey Gym</strong></sup>
-<h3>White Background</h3>
-<sub>Gym &amp; Strength</sub>
-
 <hr />
 
-<sub><strong>Exercise</strong></sub><br />
-<strong>Dumbbell Spider Curl</strong><br />
-<sub>Original filename: <code>Dumbbell Spider Curl</code></sub><br />
-<kbd>MP4 Available</kbd>
+<p>
+<sub>Original dataset name: <code>barbell_back_squat</code> · Video: <code>barbell_back_squat.mp4</code> · Poster: <a href="./public/thumbnails/01_gym_dark_mode/workout/barbell_back_squat.jpg"><code>barbell_back_squat.jpg</code></a></sub>
+</p>
 
-https://github.com/user-attachments/assets/c5105363-9bed-49ca-a819-00ae35344898
+<p>
+<kbd>Strength</kbd> <kbd>Legs</kbd> <kbd>Intermediate</kbd>
+</p>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<sub><strong>Primary Muscles:</strong> quadriceps, gluteus maximus · <strong>Equipment:</strong> barbell, weight plates, squat rack</sub>
 
-<img src="./public/thumbnails/02_gym_male_red_vertical/workout/cable_tricep_pushdown_v_bar_attachment.jpg" height="64" align="right" alt="Male Red Vertical Gym — Cable Tricep Pushdown (V-Bar attachment)) thumbnail" />
-
-<sup><strong>Male Red Vertical Gym</strong></sup>
-<h3>Male Character</h3>
-<sub>Gym &amp; Strength</sub>
-
-<hr />
-
-<sub><strong>Exercise</strong></sub><br />
-<strong>Cable Tricep Pushdown (V-Bar attachment))</strong><br />
-<sub>Original filename: <code>Cable Tricep Pushdown (V-Bar attachment))</code></sub><br />
-<kbd>MP4 Available</kbd>
-
-https://github.com/user-attachments/assets/282dea80-8980-4763-a8f0-7173cfc3f9df
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./public/thumbnails/05_home_female_400/workout/aeroplan_leg_backward_stretch.jpg" height="64" align="right" alt="Home Female 400 — Aeroplan Leg Backward Stretch thumbnail" />
-
-<sup><strong>Home Female 400</strong></sup>
-<h3>Female Character</h3>
-<sub>Home &amp; Bodyweight</sub>
-
-<hr />
-
-<sub><strong>Exercise</strong></sub><br />
-<strong>Aeroplan Leg Backward Stretch</strong><br />
-<sub>Original filename: <code>Aeroplan Leg Backward Stretch</code></sub><br />
-<kbd>MP4 Available</kbd>
-
-https://github.com/user-attachments/assets/cb6feff1-4d92-4016-8846-9f425edde020
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="./public/thumbnails/11_office_workouts/workout/seated_shoulder_rotate.jpg" height="64" align="right" alt="Office Workouts — Seated Shoulder Rotate thumbnail" />
-
-<sup><strong>Office Workouts</strong></sup>
-<h3>Office</h3>
-<sub>Workplace Mobility</sub>
-
-<hr />
-
-<sub><strong>Exercise</strong></sub><br />
-<strong>Seated Shoulder Rotate</strong><br />
-<sub>Original filename: <code>Seated Shoulder Rotate</code></sub><br />
-<kbd>MP4 Available</kbd>
-
-https://github.com/user-attachments/assets/adb96c76-24cb-42e0-9e66-aa05b917f6e3
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./public/thumbnails/12_face_yoga/workout/cheek_firming_press.jpg" height="64" align="right" alt="Face Yoga — Cheek Firming Press thumbnail" />
-
-<sup><strong>Face Yoga</strong></sup>
-<h3>Face</h3>
-<sub>Facial Fitness</sub>
-
-<hr />
-
-<sub><strong>Exercise</strong></sub><br />
-<strong>Cheek Firming Press</strong><br />
-<sub>Original filename: <code>Cheek Firming Press</code></sub><br />
-<kbd>MP4 Available</kbd>
-
-https://github.com/user-attachments/assets/fc7552d4-7ad8-416a-bf56-f280651feaa6
+<br /><br />
 
 </td>
 </tr>
 </table>
+</div>
 
 ---
 
