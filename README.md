@@ -113,13 +113,13 @@ Explore the full library and additional previews in the [Exercise Catalog](https
 The Workout Motions library contains **12 organized exercise collections** covering different visual styles, characters, environments, and exercise categories across four fitness pillars:
 
 | Fitness Pillar | Collections | Focus Areas |
-| --- | --- | --- |
-| **Gym & Strength** | `Dark Mode Gym`, `Male Red Vertical Gym`, `Male Grey Gym`, `Functional Male Grey` | Barbell, dumbbell, cable, machine, and functional strength training |
-| **Home & Bodyweight** | `Home Female 400`, `Home Female Anatomical`, `Home Male Grey` | Bodyweight, home workouts, and anatomical movement visuals |
-| **Yoga & Pilates** | `Yoga Female`, `Pilates Female`, `Wall Pilates Female` | Flexibility, posture, core control, and mat/wall routines |
-| **Wellness & Recovery** | `Office Workouts`, `Face Yoga` | Workplace mobility, desk stretches, and facial fitness |
+|---|:---:|---|
+| **Gym & Strength** | **4 Collections** | Barbell, dumbbell, cable, machine, and functional strength training |
+| **Home & Bodyweight** | **3 Collections** | Bodyweight, home workouts, and anatomical movement visuals |
+| **Yoga & Pilates** | **3 Collections** | Flexibility, posture, core control, and mat/wall routines |
+| **Wellness & Recovery** | **2 Collections** | Workplace mobility, desk stretches, and facial fitness |
 
----
+**Total: 12 Exercise Collections**
 
 ## Dataset Structure
 
