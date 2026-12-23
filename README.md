@@ -1,4 +1,4 @@
-# Workout Motions — Premium 3D Workout Animation Library
+# Workout Motions — 3D Exercise Database & Workout Animation Library
 
 [![Exercises](https://img.shields.io/badge/exercises-1%2C500%2B%20structured%20exercises-047857)](https://workoutmotions.com/catalog)
 [![Animations](https://img.shields.io/badge/animations-1%2C500%2B%203D%20MP4%20videos-059669)](https://workoutmotions.com)
@@ -10,6 +10,7 @@
 
 Designed for developers, fitness startups, workout platforms, and health technology businesses, Workout Motions delivers production-ready exercise assets with synchronized **JSON and CSV datasets**, making it easier to build interactive workout applications, personalized training experiences, digital fitness products, and advanced exercise platforms.
 
+Looking for modern **3d animated alternative to static ExerciseDB/GIF exercise database?** Workout Motions delivers 1500+ looped HD mp4 animations with a 25-field JSON & CSV schema- one-time commercial license from $49.
 Explore the library: https://workoutmotions.com/catalog
 
 Compare packages: https://workoutmotions.com/pricing
