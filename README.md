@@ -11,6 +11,7 @@
 Designed for developers, fitness startups, workout platforms, and health technology businesses, Workout Motions delivers production-ready exercise assets with synchronized **JSON and CSV datasets**, making it easier to build interactive workout applications, personalized training experiences, digital fitness products, and advanced exercise platforms.
 
 Looking for modern **3d animated alternative to static ExerciseDB/GIF exercise database?** Workout Motions delivers 1500+ looped HD mp4 animations with a 25-field JSON & CSV schema- one-time commercial license from $49.
+
 Explore the library: https://workoutmotions.com/catalog
 
 Compare packages: https://workoutmotions.com/pricing
