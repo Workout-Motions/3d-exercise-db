@@ -39,7 +39,6 @@ These restrictions apply to all free sample materials distributed by Workout Mot
 - `samples/dataset.json`
 - `samples/dataset.csv`
 - `public/assets/` — sample MP4 animations.
-- `public/thumbnails/` — sample thumbnails.
 - Any other media or metadata explicitly identified as free sample material.
 
 ### 2.2 Prohibited Sample Usage
