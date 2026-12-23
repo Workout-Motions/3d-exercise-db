@@ -71,7 +71,7 @@ Preview **Workout Motions** directly inside this README using a native GitHub MP
 
 <br />
 
-<sup><strong>DARK MODE GYM</strong> · Dark Background · Gym &amp; Strength</sup>
+<sup>Gym &amp; Strength</sup>
 
 <h2>Barbell Back Squat</h2>
 
@@ -102,14 +102,14 @@ https://github.com/user-attachments/assets/591f157b-02ed-47d1-9440-2bb78673723d
 
 The interactive preview compares **six verified Workout Motions collections** derived directly from the dataset's `collection` field:
 
-| Collection | Catalog Comparison Title | Collection Type | Sample Count | Formats |
-| --- | --- | --- | --- | --- |
-| `Dark Mode Gym` | Dark Background | Gym & Strength | 1 | MP4, JSON, CSV |
-| `Male Grey Gym` | White Background | Gym & Strength | 1 | MP4, JSON, CSV |
-| `Male Red Vertical Gym` | Male Character | Gym & Strength | 1 | MP4, JSON, CSV |
-| `Home Female 400` | Female Character | Home & Bodyweight | 1 | MP4, JSON, CSV |
-| `Office Workouts` | Office | Workplace Mobility | 1 | MP4, JSON, CSV |
-| `Face Yoga` | Face | Facial Fitness | 1 | MP4, JSON, CSV |
+| Background Type | Collection Type | Sample Count | Formats |
+| --- | --- | --- | --- |
+| Dark Background | Gym & Strength | 1 | MP4, JSON, CSV |
+| White Background | Gym & Strength | 1 | MP4, JSON, CSV |
+| Grey Background | Gym & Strength | 1 | MP4, JSON, CSV |
+| White Background | Home & Bodyweight | 1 | MP4, JSON, CSV |
+| White Background | Workplace Mobility | 1 | MP4, JSON, CSV |
+| White Background | Facial Fitness | 1 | MP4, JSON, CSV |
 
 See [`docs/COLLECTIONS.md`](./docs/COLLECTIONS.md) for collection relationships and naming details.
 
