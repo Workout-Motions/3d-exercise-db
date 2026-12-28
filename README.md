@@ -356,7 +356,7 @@ Workout Motions is available in four commercial packages designed for different 
 | **Gym Starter** | **400+ exercises** | **$49 one-time** | 3D strength training animations, JSON & CSV datasets, Commercial License |
 | **Pro Home & Gym** | **800+ exercises** | **$149 one-time** | Gym and home workout animations, JSON & CSV datasets, Commercial License |
 | **Complete Studio** | **1,500+ exercises** | **$299 one-time** | All 12 exercise collections, Master JSON & CSV datasets, Commercial License |
-| **Enterprise White-Label** | **Unlimited standalone client apps** | **$599 one-time** | Full commercial library with white-label rights for unlimited standalone client applications |
+
 
 Package details, pricing, and commercial licensing terms are available on the official website:
 
