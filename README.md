@@ -1,7 +1,7 @@
 # Workout Motions — 3D Exercise Database & Workout Animation Library
 
 [![Exercises](https://img.shields.io/badge/exercises-1%2C500%2B%20structured%20exercises-047857)](https://workoutmotions.com/catalog)
-[![Animations](https://img.shields.io/badge/animations-1%2C500%2B%203D%20MP4%20videos-059669)](https://workoutmotions.com)
+[![Animations](https://img.shields.io/badge/animations-1%2C500%2B%203D%20MP4%20videos-059669)](https://workoutmotions.com/?utm_source=github&utm_medium=referral&utm_campaign=3d_exercise_db)
 [![Collections](https://img.shields.io/badge/collections-12%20exercise%20collections-0f172a)](https://workoutmotions.com/catalog)
 [![Formats](https://img.shields.io/badge/formats-JSON%20%2B%20CSV-2563eb)](https://workoutmotions.com/developer-integration)
 [![License](https://img.shields.io/badge/license-Commercial%20%26%20Repository%20Terms-b45309)](./LICENSE.md)
@@ -10,19 +10,53 @@
 
 Designed for developers, fitness startups, workout platforms, and health technology businesses, Workout Motions delivers production-ready exercise assets with synchronized **JSON and CSV datasets**, making it easier to build interactive workout applications, personalized training experiences, digital fitness products, and advanced exercise platforms.
 
+[⭐](https://fonts.gstatic.com/s/e/notoemoji/17.0/2b50/72.png) **Star this repo** to bookmark the free 3D exercise JSON/CSV + MP4 sample for your next fitness app.
+
 Looking for modern **3d animated alternative to static ExerciseDB/GIF exercise database?** Workout Motions delivers 1500+ looped HD mp4 animations with a 25-field JSON & CSV schema- one-time commercial license from $49.
 
 Explore the library: https://workoutmotions.com/catalog
 
-Compare packages: https://workoutmotions.com/pricing
+Compare packages: https://workoutmotions.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=3d_exercise_db
 
-[![Official Website](https://img.shields.io/badge/Official_Website-059669?style=for-the-badge)](https://workoutmotions.com) [![Pricing & Packages](https://img.shields.io/badge/Pricing_%26_Packages-047857?style=for-the-badge)](https://workoutmotions.com/pricing) [![Exercise Catalog](https://img.shields.io/badge/Exercise_Catalog-0f172a?style=for-the-badge)](https://workoutmotions.com/catalog) [![Developer Integration](https://img.shields.io/badge/Developer_Integration-1e293b?style=for-the-badge)](https://workoutmotions.com/developer-integration) [![Contact Support](https://img.shields.io/badge/Contact_Support-334155?style=for-the-badge)](mailto:support@workoutmotions.com)
+[![Official Website](https://img.shields.io/badge/Official_Website-059669?style=for-the-badge)](https://workoutmotions.com/?utm_source=github&utm_medium=referral&utm_campaign=3d_exercise_db) [![Pricing & Packages](https://img.shields.io/badge/Pricing_%26_Packages-047857?style=for-the-badge)](https://workoutmotions.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=3d_exercise_db) [![Exercise Catalog](https://img.shields.io/badge/Exercise_Catalog-0f172a?style=for-the-badge)](https://workoutmotions.com/catalog) [![Developer Integration](https://img.shields.io/badge/Developer_Integration-1e293b?style=for-the-badge)](https://workoutmotions.com/developer-integration) [![Contact Support](https://img.shields.io/badge/Contact_Support-334155?style=for-the-badge)](mailto:support@workoutmotions.com)
 
 ---
 
 ## Navigation
 
-[Library Statistics](#library-statistics) · [What Makes Workout Motions Different?](#what-makes-workout-motions-different) · [Video Preview](#video-preview) · [Exercise Collection Overview](#exercise-collection-overview) · [Dataset Structure](#dataset-structure) · [Commercial Packages](#commercial-packages) · [Developer Resources](#developer-resources) · [Licensing](#licensing)
+[Quick Start](#quick-start) · [Library Statistics](#library-statistics) · [What Makes Workout Motions Different?](#what-makes-workout-motions-different) · [Video Preview](#video-preview) · [Exercise Collection Overview](#exercise-collection-overview) · [Dataset Structure](#dataset-structure) · [Commercial Packages](#commercial-packages) · [Developer Resources](#developer-resources) · [Licensing](#licensing)
+
+---
+
+## Quick Start
+
+Explore the working 6-exercise sample directly in this repository:
+
+- **Sample Guide:** [`sample/README.md`](./sample/README.md)
+- **JSON Dataset:** [`sample/sample.json`](./sample/sample.json)
+- **CSV Dataset:** [`sample/sample.csv`](./sample/sample.csv)
+- **MP4 Animations:** [`sample/videos/`](./sample/videos/)
+
+The example below loads `sample/sample.json`, reads the exercise metadata, and renders the matching 3D MP4 video in the browser:
+
+```javascript
+const response = await fetch("./sample/sample.json");
+const exercises = await response.json();
+
+console.log(`Loaded ${exercises.length} sample exercises:`, exercises);
+
+const squat = exercises.find((ex) => ex.exerciseId === "LCL-01-004") ?? exercises[0];
+console.log(squat.name, squat.primaryMuscles, squat.equipment);
+
+const video = document.createElement("video");
+video.src = `./${squat.videoFile}`; // "./sample/videos/barbell_back_squat.mp4"
+video.controls = true;
+video.playsInline = true;
+
+document.body.appendChild(video);
+```
+
+See [`sample/README.md`](./sample/README.md) for details on the included files and evaluation-only usage terms.
 
 ---
 
@@ -70,7 +104,7 @@ Get professionally organized 3D exercise animations and structured fitness data 
 
 **Explore the library:** https://workoutmotions.com/catalog
 
-**Compare packages:** https://workoutmotions.com/pricing
+**Compare packages:** https://workoutmotions.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=3d_exercise_db
 
 ---
 
@@ -151,24 +185,25 @@ Both **JSON** and **CSV** formats are included in commercial packages with consi
 
 ## Commercial Packages
 
-Workout Motions is available in three commercial packages designed for different product stages and content needs:
+Workout Motions is available in four commercial packages designed for different product stages and content needs:
 
-| Package | Exercises | Highlights |
-| --- | --- | --- |
-| **Gym Starter** | **400+ Exercises** | 3D strength training animations, JSON & CSV datasets, Commercial License |
-| **Pro Home & Gym** | **800+ Exercises** | Gym and home workout animations, JSON & CSV datasets, Commercial License |
-| **Complete Studio** | **1,500+ Exercises** | All 12 exercise collections, Master JSON & CSV datasets, Commercial License |
+| Package | Included Exercises | Price | Highlights |
+| --- | --- | --- | --- |
+| **Gym Starter** | **400+ exercises** | **$49 one-time** | 3D strength training animations, JSON & CSV datasets, Commercial License |
+| **Pro Home & Gym** | **800+ exercises** | **$149 one-time** | Gym and home workout animations, JSON & CSV datasets, Commercial License |
+| **Complete Studio** | **1,500+ exercises** | **$299 one-time** | All 12 exercise collections, Master JSON & CSV datasets, Commercial License |
+| **Enterprise White-Label** | **Unlimited standalone client apps** | **$599 one-time** | Full commercial library with white-label rights for unlimited standalone client applications |
 
 Package details, pricing, and commercial licensing terms are available on the official website:
 
-👉 **[View Pricing & Commercial Packages](https://workoutmotions.com/pricing)**
+👉 **[Commercial Packages & Pricing](https://workoutmotions.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=3d_exercise_db)**
 
 ---
 
 ## Developer Resources
 
-- **Official Website:** [https://workoutmotions.com](https://workoutmotions.com)
-- **Pricing & Packages:** [https://workoutmotions.com/pricing](https://workoutmotions.com/pricing)
+- **[Official Website](https://workoutmotions.com/?utm_source=github&utm_medium=referral&utm_campaign=3d_exercise_db)** — Overview of the Workout Motions 3D exercise library
+- **[Commercial Packages & Pricing](https://workoutmotions.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=3d_exercise_db)** — Compare Gym Starter, Pro Home & Gym, Complete Studio, and Enterprise White-Label
 - **Developer Integration:** [https://workoutmotions.com/developer-integration](https://workoutmotions.com/developer-integration)
 - **Commercial License:** [https://workoutmotions.com/license](https://workoutmotions.com/license)
 - **Exercise Catalog:** [https://workoutmotions.com/catalog](https://workoutmotions.com/catalog)
