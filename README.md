@@ -37,23 +37,187 @@ Explore the working 6-exercise sample directly in this repository:
 - **CSV Dataset:** [`sample/sample.csv`](./sample/sample.csv)
 - **MP4 Animations:** [`sample/videos/`](./sample/videos/)
 
-The example below loads `sample/sample.json`, reads the exercise metadata, and renders the matching 3D MP4 video in the browser:
+The sample dataset and 3D MP4 animations can be integrated directly into native Android applications using **Java** or **Kotlin**.
 
-```javascript
-const response = await fetch("./sample/sample.json");
-const exercises = await response.json();
+### Android Manifest Permission
 
-console.log(`Loaded ${exercises.length} sample exercises:`, exercises);
+Add the `INTERNET` permission to `AndroidManifest.xml` so the app can fetch `sample.json` and stream the MP4 video:
 
-const squat = exercises.find((ex) => ex.exerciseId === "LCL-01-004") ?? exercises[0];
-console.log(squat.name, squat.primaryMuscles, squat.equipment);
+```xml
+<uses-permission android:name="android.permission.INTERNET" />
+```
 
-const video = document.createElement("video");
-video.src = `./${squat.videoFile}`; // "./sample/videos/barbell_back_squat.mp4"
-video.controls = true;
-video.playsInline = true;
+### Android (Java)
 
-document.body.appendChild(video);
+```java
+import android.net.Uri;
+import android.os.Bundle;
+import android.util.Log;
+import android.widget.MediaController;
+import android.widget.VideoView;
+import androidx.appcompat.app.AppCompatActivity;
+import org.json.JSONArray;
+import org.json.JSONObject;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.util.concurrent.Executors;
+
+public class ExerciseQuickStartActivity extends AppCompatActivity {
+    private static final String BASE_RAW_URL =
+            "https://raw.githubusercontent.com/Workout-Motions/3d-exercise-db/main/";
+    private static final String SAMPLE_JSON_URL =
+            "https://raw.githubusercontent.com/Workout-Motions/3d-exercise-db/main/sample/sample.json";
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_exercise);
+
+        VideoView videoView = findViewById(R.id.videoView);
+
+        Executors.newSingleThreadExecutor().execute(() -> {
+            HttpURLConnection conn = null;
+            try {
+                conn = (HttpURLConnection) new URL(SAMPLE_JSON_URL).openConnection();
+                conn.setRequestMethod("GET");
+
+                int status = conn.getResponseCode();
+                if (status != HttpURLConnection.HTTP_OK) {
+                    Log.e("WorkoutMotions", "HTTP error: " + status);
+                    return;
+                }
+
+                StringBuilder sb = new StringBuilder();
+                try (BufferedReader reader = new BufferedReader(
+                        new InputStreamReader(conn.getInputStream()))) {
+                    String line;
+                    while ((line = reader.readLine()) != null) {
+                        sb.append(line);
+                    }
+                }
+
+                JSONArray exercises = new JSONArray(sb.toString());
+                JSONObject target = null;
+                for (int i = 0; i < exercises.length(); i++) {
+                    JSONObject item = exercises.getJSONObject(i);
+                    if ("LCL-01-004".equals(item.optString("exerciseId"))) {
+                        target = item;
+                        break;
+                    }
+                }
+
+                if (target == null) {
+                    Log.e("WorkoutMotions", "Exercise LCL-01-004 not found.");
+                    return;
+                }
+
+                String name = target.getString("name");
+                JSONArray primaryMuscles = target.getJSONArray("primaryMuscles");
+                JSONArray equipment = target.getJSONArray("equipment");
+                String videoFile = target.getString("videoFile");
+                String videoUrl = BASE_RAW_URL + videoFile;
+                Log.d("WorkoutMotions", name + " | " + primaryMuscles + " | " + equipment);
+
+                runOnUiThread(() -> {
+                    MediaController controller = new MediaController(this);
+                    controller.setAnchorView(videoView);
+                    videoView.setMediaController(controller);
+                    videoView.setVideoURI(Uri.parse(videoUrl));
+                    videoView.setOnPreparedListener(mp -> videoView.start());
+                });
+            } catch (Exception e) {
+                Log.e("WorkoutMotions", "Failed to load sample exercise", e);
+            } finally {
+                if (conn != null) {
+                    conn.disconnect();
+                }
+            }
+        });
+    }
+}
+```
+
+### Android (Kotlin)
+
+```kotlin
+import android.net.Uri
+import android.os.Bundle
+import android.util.Log
+import android.widget.MediaController
+import android.widget.VideoView
+import androidx.appcompat.app.AppCompatActivity
+import org.json.JSONArray
+import org.json.JSONObject
+import java.net.HttpURLConnection
+import java.net.URL
+import java.util.concurrent.Executors
+
+class ExerciseQuickStartActivity : AppCompatActivity() {
+    private val baseRawUrl =
+        "https://raw.githubusercontent.com/Workout-Motions/3d-exercise-db/main/"
+    private val sampleJsonUrl =
+        "https://raw.githubusercontent.com/Workout-Motions/3d-exercise-db/main/sample/sample.json"
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_exercise)
+
+        val videoView = findViewById<VideoView>(R.id.videoView)
+
+        Executors.newSingleThreadExecutor().execute {
+            var conn: HttpURLConnection? = null
+            try {
+                val connection = (URL(sampleJsonUrl).openConnection() as HttpURLConnection).apply {
+                    requestMethod = "GET"
+                }
+                conn = connection
+
+                if (connection.responseCode != HttpURLConnection.HTTP_OK) {
+                    Log.e("WorkoutMotions", "HTTP error: ${connection.responseCode}")
+                    return@execute
+                }
+
+                val body = connection.inputStream.bufferedReader().use { it.readText() }
+                val exercises = JSONArray(body)
+
+                var target: JSONObject? = null
+                for (i in 0 until exercises.length()) {
+                    val item = exercises.getJSONObject(i)
+                    if (item.optString("exerciseId") == "LCL-01-004") {
+                        target = item
+                        break
+                    }
+                }
+
+                if (target == null) {
+                    Log.e("WorkoutMotions", "Exercise LCL-01-004 not found.")
+                    return@execute
+                }
+
+                val name = target.getString("name")
+                val primaryMuscles = target.getJSONArray("primaryMuscles")
+                val equipment = target.getJSONArray("equipment")
+                val videoFile = target.getString("videoFile")
+                val videoUrl = baseRawUrl + videoFile
+                Log.d("WorkoutMotions", "$name | $primaryMuscles | $equipment")
+
+                runOnUiThread {
+                    val controller = MediaController(this)
+                    controller.setAnchorView(videoView)
+                    videoView.setMediaController(controller)
+                    videoView.setVideoURI(Uri.parse(videoUrl))
+                    videoView.setOnPreparedListener { videoView.start() }
+                }
+            } catch (e: Exception) {
+                Log.e("WorkoutMotions", "Failed to load sample exercise", e)
+            } finally {
+                conn?.disconnect()
+            }
+        }
+    }
+}
 ```
 
 See [`sample/README.md`](./sample/README.md) for details on the included files and evaluation-only usage terms.
