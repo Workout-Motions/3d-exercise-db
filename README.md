@@ -328,18 +328,60 @@ Below is an **illustrative schema example** showing the structure of an exercise
 ```json
 {
   "exerciseId": "LCL-01-004",
-  "name": "Barbell Back Squat",
+  "name": "barbell_back_squat",
   "originalFileName": "barbell_back_squat",
-  "aliases": ["Back Squat", "Barbell Squat"],
+  "aliases": [
+    "Back Squat",
+    "Barbell Squat"
+  ],
+  "pillar": "1. Gym & Strength",
   "collection": "Dark Mode Gym",
+  "folderName": "01_gym_dark_mode",
+  "videoFile": "01_gym_dark_mode/workout/barbell_back_squat.mp4",
+  "background": "dark-charcoal",
+  "aspectRatio": "1:1",
   "bodyPart": "legs",
-  "primaryMuscles": ["quadriceps", "gluteus maximus"],
-  "secondaryMuscles": ["hamstrings", "adductors", "erector spinae", "rectus abdominis"],
-  "equipment": ["barbell", "weight plates", "squat rack"],
+  "primaryMuscles": [
+    "quadriceps",
+    "gluteus maximus"
+  ],
+  "secondaryMuscles": [
+    "hamstrings",
+    "adductors",
+    "erector spinae",
+    "rectus abdominis"
+  ],
+  "hasMuscleHighlight": false,
+  "equipment": [
+    "barbell",
+    "weight plates",
+    "squat rack"
+  ],
   "difficulty": "intermediate",
   "category": "strength",
   "movementPattern": "squat",
-  "videoFile": "01_gym_dark_mode/workout/barbell_back_squat.mp4"
+  "forceType": "push",
+  "mechanics": "compound",
+  "isUnilateral": false,
+  "tags": [
+    "lower body",
+    "leg strength",
+    "quad focused",
+    "glute development",
+    "barbell training",
+    "free weights"
+  ],
+  "isActive": true,
+  "description": [
+    "A primary lower-body compound lift for developing overall leg strength, muscle mass, and full-body stability. It primarily targets the quadriceps and gluteus maximus while heavily recruiting the hamstrings, adductors, and spinal erectors."
+  ],
+  "instructions": [
+    "Position the barbell across your upper back in a squat rack, grip it firmly, and unrack by standing tall.",
+    "Take two controlled steps back and set your feet roughly shoulder-width apart with toes slightly turned out.",
+    "Inhale deeply into your torso, brace your core, and keep your spine neutral.",
+    "Bend at the hips and knees to descend until your thighs are at least parallel to the floor.",
+    "Drive through your whole foot to stand back up to the starting position while maintaining a steady torso angle."
+  ]
 }
 ```
 
