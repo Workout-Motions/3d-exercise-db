@@ -351,7 +351,7 @@ Below is an **illustrative schema example** showing the structure of an exercise
     "erector spinae",
     "rectus abdominis"
   ],
-  "hasMuscleHighlight": false,
+  "hasMuscleHighlight": true,
   "equipment": [
     "barbell",
     "weight plates",
